@@ -60,6 +60,32 @@
     <li>
   <div class="pub-row">
     <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
+      <img src="assets/img/pepper_chatgpt.png" class="teaser img-fluid z-depth-1" style="width=100;height=40%">
+      <abbr class="badge">ICMHI 2026</abbr>
+    </div>
+
+    <div class="col-sm-9" style="position: relative;padding-right: 15px;padding-left: 20px;">
+      <div class="title">
+        <!-- Add href="..." once the paper link/DOI is available -->
+        <a>A Framework to Integrate ChatGPT Into the Pepper Humanoid Robot for Seamless Human-Robot Interaction Studies</a>
+      </div>
+
+      <div class="author">
+        Fahim Shahriar, MD Tousif Tanjim Anan, <strong>Zannatul Ferdousee</strong>, Jace M Rudolf, Sifat R. Wahid, MD Momen Bhuiyan, Arshia Khan
+      </div>
+
+      <div class="periodical">
+        <em>2026 10th International Conference on Medical and Health Informatics (ICMHI 2026) <strong>(Accepted and Presented)</strong></em>
+      </div>
+    </div>
+  </div>
+</li>
+<br>
+
+
+    <li>
+  <div class="pub-row">
+    <div class="col-sm-3 abbr" style="position: relative;padding-right: 15px;padding-left: 15px;">
       <img src="assets\img\haptics.jpg" class="teaser img-fluid z-depth-1" style="width=100;height=40%">
       <abbr class="badge">SAGE</abbr>
     </div>

@@ -6,7 +6,7 @@ layout: homepage
 ---
 
 
-I am an M.S. student in Computer Science at the University of Minnesota Duluth, working with Dr. Arshia Khan in the **DECRS Lab**. My work focuses on intelligent robotic systems for **vulnerable populations**, particularly in senior care settings. I work directly with older adults to explore how social robots can support meaningful, comfortable, and engaging experiences.
+I am an M.S. student in Computer Science at the University of Minnesota Duluth, working with Dr. Arshia Khan in the **[DECRS Lab](https://sites.google.com/d.umn.edu/arshia-khan/dementia-and-elderly-care-robotics-and-sensing-lab)**. My work focuses on intelligent robotic systems for **vulnerable populations**, particularly in senior care settings. I work directly with older adults to explore how social robots can support meaningful, comfortable, and engaging experiences.
 
 My master’s thesis explores haptics in human-robot interaction, examining how the introduction of physical touch can influence people’s perceptions and responses during interactions with **social robots**. Through touch-based activities with humanoid robots, I aim to better understand the role of haptic communication in shaping acceptance and the overall interaction experience.
 
